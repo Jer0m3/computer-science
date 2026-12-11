@@ -8,6 +8,13 @@ Tick the boxes as you go (`- [x]`). Details for each challenge: [practice.md](pr
 
 ---
 
+## Stage 0 – Pre-course
+
+Start this together with stage 1 and finish Part A before stage 3. Details: [pre-course.md](pre-course.md).
+
+- [ ] Part A – Math basics up to Abitur level, then logic, sets and proofs
+- [ ] Part B – Academic work: reading papers, citing, writing (any time)
+
 ## Stage 1 – Getting started
 
 **Learn**
