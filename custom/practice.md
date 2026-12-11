@@ -11,7 +11,7 @@ Status legend: ✅ done · 🟡 in progress · ⬜ planned
 Challenge | Status | What you do | Stage
 :-- | :--: | :-- | :--
 [Cryptopals](https://cryptopals.com) | ⬜ | 8 sets: implement real-world crypto attacks yourself (CBC padding oracle, ECB, MT19937, RSA…) | 4 (sets 1–4), 8 (sets 5–8)
-[CryptoHack](https://cryptohack.org) | ⬜ | Guided crypto challenges, from encoding basics to RSA, ECC and lattices | 3
+[CryptoHack](https://cryptohack.org) | ⬜ | Guided crypto challenges, from encoding basics to RSA, ECC and lattices | 3 (Lattices: 11)
 
 ## Build-it-yourself (programming & systems)
 
@@ -24,7 +24,35 @@ Challenge | Status | What you do | Stage
 [Build your own X](https://github.com/codecrafters-io/build-your-own-x) | ⬜ | Tutorial collection for rebuilding technologies from scratch | 2
 [Advent of Code](https://adventofcode.com) | ⬜ | 25 puzzles per year, all past years available | 1
 [Project Euler](https://projecteuler.net) | ⬜ | Math and algorithms problems | 3
-[Exercism](https://exercism.org) | ⬜ | Language tracks with mentoring | 1
+[Exercism](https://exercism.org) | ⬜ | Language tracks with mentoring | 1 (Python), 2 (Racket, OCaml, Ruby)
+[Crafting Interpreters](https://craftinginterpreters.com) | ⬜ | Build a tree-walking interpreter in Java and a bytecode VM in C | 11
+[Ray Tracing in One Weekend](https://raytracing.github.io) | ⬜ | Write a ray tracer from scratch | 8
+
+## Algorithms & theory
+
+Challenge | Status | What you do | Stage
+:-- | :--: | :-- | :--
+[CSES Problem Set](https://cses.fi/problemset/) | ⬜ | 300+ problems sorted by topic: sorting, graphs, DP, trees, geometry | 8 (Geometry: 11)
+[Kattis](https://open.kattis.com) | ⬜ | Competitive programming problems with difficulty ratings | 8
+[LeetCode](https://leetcode.com) | ⬜ | Interview-style algorithm problems | 8
+[JFLAP](https://www.jflap.org) | ⬜ | Build and simulate automata, grammars and Turing machines | 11
+[CodinGame bot programming](https://www.codingame.com/multiplayer/bot-programming) | ⬜ | Write game bots (minimax, game trees) that play against others | 11
+
+## Math & logic
+
+Challenge | Status | What you do | Stage
+:-- | :--: | :-- | :--
+[Natural Number Game](https://adam.math.hhu.de/#/g/leanprover-community/nng4) | ⬜ | Prove basic facts about numbers in Lean, mostly by induction | 3
+[Z3 Guide](https://microsoft.github.io/z3guide/) | ⬜ | Interactive tutorial for the Z3 SMT solver: logic, constraints, solving puzzles | 11
+[Seeing Theory](https://seeing-theory.brown.edu) | ⬜ | Interactive visual introduction to probability and statistics | 11
+
+## Data & databases
+
+Challenge | Status | What you do | Stage
+:-- | :--: | :-- | :--
+[SQL Murder Mystery](https://mystery.knightlab.com) | ⬜ | Solve a crime by querying a SQL database | 8
+[PostgreSQL Exercises](https://pgexercises.com) | ⬜ | Graded SQL exercises from simple selects to recursive queries | 8
+[Kaggle Learn](https://www.kaggle.com/learn) | ⬜ | Short hands-on ML courses, then real competitions (start with Titanic) | 8
 
 ## Web security
 
@@ -32,6 +60,7 @@ Challenge | Status | What you do | Stage
 :-- | :--: | :-- | :--
 [PortSwigger Web Security Academy](https://portswigger.net/web-security) | ⬜ | Free labs for every major web vulnerability class (SQLi, XSS, SSRF, request smuggling…) | 9
 [OWASP WrongSecrets](https://github.com/OWASP/wrongsecrets) | ⬜ | Find secrets stored the wrong way in apps, containers and Kubernetes | 4
+[OWASP WebGoat](https://github.com/WebGoat/WebGoat) | ⬜ | Deliberately vulnerable Java web app with guided lessons | 8
 
 ## Cloud security
 
